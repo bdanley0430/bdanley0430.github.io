@@ -209,4 +209,381 @@
                   type="button"
                   aria-controls="mobile-menu"
                   aria-expanded="false"
-                  class="p-2.5 rounded-lg text-textSecondary hover:text-textPrimary hover:bg-surface
+                  class="p-2.5 rounded-lg text-textSecondary hover:text-textPrimary hover:bg-surface border border-borderSubtle focus:outline-none focus:border-cyanAccent transition-colors">
+            <span class="sr-only">Open main menu</span>
+            <svg id="icon-hamburger" class="w-5 h-5 block" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-surface/95 backdrop-blur-lg border-b border-borderSubtle">
+      <div class="px-4 pt-3 pb-5 space-y-2">
+        <a href="#home" class="mobile-nav-link block font-mono text-sm px-3.5 py-2.5 rounded-lg text-textPrimary bg-obsidian/70 border border-borderSubtle">
+          00 // Home
+        </a>
+
+        <div class="rounded-lg border border-borderSubtle bg-obsidian/40 overflow-hidden">
+          <button id="mobile-projects-toggle"
+                  type="button"
+                  aria-expanded="false"
+                  class="w-full flex items-center justify-between font-mono text-sm px-3.5 py-2.5 text-textPrimary hover:text-cyanAccent transition-colors">
+            <span>01 // Projects</span>
+            <svg id="mobile-projects-chevron" class="w-4 h-4 text-textSecondary transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          
+          <div id="mobile-projects-list" class="hidden px-2 pb-2.5 pt-1 space-y-1 border-t border-borderSubtle/70 bg-obsidian/60">
+            <a href="Project%206.html" class="mobile-nav-link block px-3 py-2 rounded-md font-mono text-xs text-cyanAccent hover:bg-surface">
+              01 // National Park Trail Ratings (Project 6)
+            </a>
+            <a href="#projects-archive" class="mobile-nav-link block px-3 py-2 rounded-md font-mono text-xs text-textSecondary hover:text-cyanAccent hover:bg-surface">
+              02 // Telehealth Parity &amp; ED Visits
+            </a>
+            <a href="#projects-archive" class="mobile-nav-link block px-3 py-2 rounded-md font-mono text-xs text-textSecondary hover:text-cyanAccent hover:bg-surface">
+              03 // Olympic Medals &amp; Incumbency
+            </a>
+            <a href="#projects-archive" class="mobile-nav-link block px-3 py-2 rounded-md font-mono text-xs text-textSecondary hover:text-cyanAccent hover:bg-surface">
+              04 // Supply Shortage Forecasting
+            </a>
+          </div>
+        </div>
+
+        <a href="#about" class="mobile-nav-link block font-mono text-sm px-3.5 py-2.5 rounded-lg text-textSecondary hover:text-textPrimary hover:bg-obsidian/70 transition-colors">
+          02 // About
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT                                                          -->
+  <!-- ===================================================================== -->
+  <main class="flex-grow">
+    
+    <!-- HERO SECTION -->
+    <section id="home" class="relative pt-14 pb-20 sm:pt-20 sm:pb-28 border-b border-borderSubtle">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          
+          <!-- Terminal Status Badge -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-surface border border-borderSubtle mb-7">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emeraldAccent opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-emeraldAccent"></span>
+            </span>
+            <code class="font-mono text-xs text-textSecondary">
+              <span class="text-emeraldAccent">&gt;</span> status: <span class="text-textPrimary">open_to_2027_analytics_&_policy_roles</span>
+            </code>
+          </div>
+
+          <!-- Typewriter Headline -->
+          <h1 class="font-mono text-3xl sm:text-5xl lg:text-[3.25rem] font-bold tracking-tight text-textPrimary leading-[1.15]">
+            Turning raw data into
+            <span class="text-cyanAccent">evidence-based policy</span><span class="inline-block w-2.5 h-7 sm:h-10 bg-cyanAccent ml-1 align-middle animate-cursor-blink" aria-hidden="true"></span>
+          </h1>
+
+          <!-- Biography -->
+          <p class="mt-6 text-base sm:text-lg text-textSecondary leading-relaxed font-normal max-w-2xl">
+            I’m <span class="text-textPrimary font-medium">Blake Danley</span>, an Economics undergraduate at Brigham Young University (Spring 2027) specializing in applied econometrics, statistical modeling, and quantitative policy analysis. I build reproducible workflows in R, Stata, and Python to translate complex datasets into clear empirical insights.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="Project%206.html"
+               class="font-mono text-sm font-medium px-6 py-3 rounded-lg bg-cyanAccent text-obsidian hover:bg-cyanAccent/90 transition-all shadow-lg shadow-cyanAccent/15 inline-flex items-center gap-2">
+              <span>Read Latest: Project 6</span>
+              <span>→</span>
+            </a>
+
+            <button id="hero-explore-btn"
+                    type="button"
+                    class="font-mono text-sm font-medium px-6 py-3 rounded-lg bg-surface text-textPrimary border border-borderSubtle hover:border-cyanAccent/60 hover:text-cyanAccent transition-all inline-flex items-center gap-2 cursor-pointer">
+              <span>All Projects</span>
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Quantitative Profile Strip -->
+          <div class="mt-14 pt-8 border-t border-borderSubtle/80 grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8">
+            <div>
+              <div class="font-mono text-2xl sm:text-3xl font-bold text-textPrimary">BYU '27</div>
+              <div class="font-mono text-xs text-textSecondary mt-1">B.S. Economics • Quantitative Track</div>
+            </div>
+            <div>
+              <div class="font-mono text-2xl sm:text-3xl font-bold text-cyanAccent">R / Stata</div>
+              <div class="font-mono text-xs text-textSecondary mt-1">Econometrics &amp; Causal Inference</div>
+            </div>
+            <div class="col-span-2 sm:col-span-1">
+              <div class="font-mono text-2xl sm:text-3xl font-bold text-emeraldAccent">Quarto</div>
+              <div class="font-mono text-xs text-textSecondary mt-1">Reproducible Research &amp; Reporting</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & TECHNICAL STACK SECTION -->
+    <section id="about" class="py-20 border-b border-borderSubtle bg-obsidian/40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Left Column: Narrative -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="font-mono text-xs uppercase tracking-widest text-cyanAccent">
+              // 02. About &amp; Methodology
+            </div>
+            <h2 class="font-mono text-2xl sm:text-3xl font-bold text-textPrimary">
+              Economic intuition grounded in empirical rigor.
+            </h2>
+            <p class="text-textSecondary leading-relaxed">
+              My background combines formal training in econometrics, statistics, and machine learning with a practical, systems-oriented mindset shaped by prior commercial aviation training. Whether evaluating state healthcare mandates with difference-in-differences or modeling trail satisfaction across U.S. National Parks, I prioritize transparent assumptions and honest diagnostics.
+            </p>
+            <p class="text-textSecondary leading-relaxed">
+              I am actively pursuing entry-level quantitative analytics, public policy research, and federal analytical roles (GS-7 / Operations Research &amp; Program Analysis tracks) ahead of my Spring 2027 graduation.
+            </p>
+
+            <!-- Quick Project Index Links -->
+            <div id="projects-archive" class="pt-4">
+              <div class="font-mono text-xs text-textSecondary mb-3">Featured empirical &amp; statistical studies:</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a href="Project%206.html" class="p-3.5 rounded-xl bg-surface border border-cyanAccent/40 hover:border-cyanAccent transition-all group">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono text-xs text-cyanAccent group-hover:underline">01 // Project 6: Trail Ratings</span>
+                    <span class="font-mono text-[10px] text-emeraldAccent">HTML →</span>
+                  </div>
+                  <div class="text-xs text-textSecondary mt-1">ANCOVA, route-view interactions &amp; adjusted park leaderboards</div>
+                </a>
+                <div class="p-3.5 rounded-xl bg-surface border border-borderSubtle">
+                  <div class="font-mono text-xs text-textPrimary">02 // Telehealth Parity Mandates</div>
+                  <div class="text-xs text-textSecondary mt-1">Two-Way Fixed Effects &amp; event study on ER utilization (1999–2019)</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-surface border border-borderSubtle">
+                  <div class="font-mono text-xs text-textPrimary">03 // Olympic Success &amp; Elections</div>
+                  <div class="text-xs text-textSecondary mt-1">Cross-national panel &amp; ML estimation of incumbent vote share (1960–2024)</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-surface border border-borderSubtle">
+                  <div class="font-mono text-xs text-textPrimary">04 // Supply Shortage Forecasting</div>
+                  <div class="text-xs text-textSecondary mt-1">XGBoost predictive model &amp; Monte Carlo simulations in R</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Terminal Code Card / Core Stack -->
+          <div class="lg:col-span-5">
+            <div class="rounded-xl bg-surface border border-borderSubtle overflow-hidden shadow-xl">
+              <div class="px-4 py-3 bg-obsidian border-b border-borderSubtle flex items-center justify-between">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emeraldAccent/80"></span>
+                </div>
+                <span class="font-mono text-xs text-textSecondary">toolkit_manifest.json</span>
+              </div>
+              
+              <div class="p-5 font-mono text-xs sm:text-[13px] leading-relaxed overflow-x-auto">
+<pre class="text-textSecondary"><span class="text-cyanAccent">{</span>
+  <span class="text-emeraldAccent">"languages"</span>: [
+    <span class="text-textPrimary">"R"</span>, <span class="text-textPrimary">"Stata"</span>, <span class="text-textPrimary">"Python"</span>, <span class="text-textPrimary">"SQL"</span>
+  ],
+  <span class="text-emeraldAccent">"econometrics_&_stats"</span>: [
+    <span class="text-textPrimary">"TWFE / DiD"</span>, <span class="text-textPrimary">"ANCOVA / GLM"</span>,
+    <span class="text-textPrimary">"emmeans"</span>, <span class="text-textPrimary">"Monte Carlo"</span>
+  ],
+  <span class="text-emeraldAccent">"data_&_ml"</span>: [
+    <span class="text-textPrimary">"tidyverse"</span>, <span class="text-textPrimary">"XGBoost"</span>,
+    <span class="text-textPrimary">"rvest"</span>, <span class="text-textPrimary">"pandas"</span>
+  ],
+  <span class="text-emeraldAccent">"publishing_&_workflow"</span>: [
+    <span class="text-textPrimary">"Quarto"</span>, <span class="text-textPrimary">"Git / GitHub"</span>,
+    <span class="text-textPrimary">"Positron"</span>, <span class="text-textPrimary">"Excel"</span>
+  ]
+<span class="text-cyanAccent">}</span></pre>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- CONTACT FOOTER                                                        -->
+  <!-- ===================================================================== -->
+  <footer id="contact" class="bg-surface/60 border-t border-borderSubtle py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        
+        <div>
+          <div class="font-mono text-xs text-emeraldAccent mb-1">// 03. Establish Connection</div>
+          <h3 class="font-mono text-lg sm:text-xl font-semibold text-textPrimary">
+            Open to data analytics, econometrics, and policy opportunities.
+          </h3>
+          <p class="mt-1 font-mono text-xs text-textSecondary">
+            Provo, Utah • B.S. Economics, Brigham Young University (Class of 2027)
+          </p>
+        </div>
+
+        <!-- Right: Social Links -->
+        <div class="flex items-center gap-3">
+          <a href="https://www.linkedin.com/in/blake-danley/"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="LinkedIn Profile"
+             class="group inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-obsidian border border-borderSubtle hover:border-cyanAccent/60 text-textSecondary hover:text-textPrimary transition-all">
+            <svg class="w-4 h-4 text-cyanAccent" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+            <span class="font-mono text-xs font-medium">LinkedIn</span>
+          </a>
+
+          <a href="https://github.com/bdanley0430"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="GitHub Profile"
+             class="group inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-obsidian border border-borderSubtle hover:border-cyanAccent/60 text-textSecondary hover:text-textPrimary transition-all">
+            <svg class="w-4 h-4 text-textPrimary group-hover:text-cyanAccent transition-colors" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+            <span class="font-mono text-xs font-medium">GitHub</span>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="mt-8 pt-6 border-t border-borderSubtle/60 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-mono text-textSecondary">
+        <span>© 2026 Blake Danley. All rights reserved.</span>
+        <span>Built with clean semantics &amp; Quarto.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- VANILLA JAVASCRIPT INTERACTIONS                                       -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const dropdownWrapper = document.getElementById('desktop-projects-dropdown');
+      const dropdownBtn = document.getElementById('projects-dropdown-btn');
+      const dropdownChevron = document.getElementById('projects-chevron');
+      const heroExploreBtn = document.getElementById('hero-explore-btn');
+
+      let isPinnedOpen = false;
+      let hoverTimeout = null;
+
+      function setDropdownState(open) {
+        if (open) {
+          dropdownWrapper.classList.add('dropdown-open');
+          dropdownBtn.setAttribute('aria-expanded', 'true');
+          dropdownChevron.classList.add('rotate-180', 'text-cyanAccent');
+        } else {
+          dropdownWrapper.classList.remove('dropdown-open');
+          dropdownBtn.setAttribute('aria-expanded', 'false');
+          dropdownChevron.classList.remove('rotate-180', 'text-cyanAccent');
+          isPinnedOpen = false;
+        }
+      }
+
+      dropdownWrapper.addEventListener('mouseenter', () => {
+        clearTimeout(hoverTimeout);
+        setDropdownState(true);
+      });
+
+      dropdownWrapper.addEventListener('mouseleave', () => {
+        if (!isPinnedOpen) {
+          hoverTimeout = setTimeout(() => setDropdownState(false), 160);
+        }
+      });
+
+      dropdownBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        isPinnedOpen = !isPinnedOpen;
+        setDropdownState(isPinnedOpen);
+      });
+
+      heroExploreBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (window.innerWidth >= 768) {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          isPinnedOpen = true;
+          setDropdownState(true);
+        } else {
+          openMobileMenu();
+          mobileProjectsList.classList.remove('hidden');
+          mobileProjectsToggle.setAttribute('aria-expanded', 'true');
+          mobileProjectsChevron.classList.add('rotate-180');
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!dropdownWrapper.contains(e.target)) {
+          setDropdownState(false);
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          setDropdownState(false);
+          closeMobileMenu();
+        }
+      });
+
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconHamburger = document.getElementById('icon-hamburger');
+      const iconClose = document.getElementById('icon-close');
+
+      const mobileProjectsToggle = document.getElementById('mobile-projects-toggle');
+      const mobileProjectsList = document.getElementById('mobile-projects-list');
+      const mobileProjectsChevron = document.getElementById('mobile-projects-chevron');
+
+      function openMobileMenu() {
+        mobileMenu.classList.remove('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        iconHamburger.classList.add('hidden');
+        iconClose.classList.remove('hidden');
+      }
+
+      function closeMobileMenu() {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        iconHamburger.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      }
+
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        isOpen ? closeMobileMenu() : openMobileMenu();
+      });
+
+      mobileProjectsToggle.addEventListener('click', () => {
+        const isExpanded = mobileProjectsToggle.getAttribute('aria-expanded') === 'true';
+        mobileProjectsToggle.setAttribute('aria-expanded', String(!isExpanded));
+        mobileProjectsList.classList.toggle('hidden');
+        mobileProjectsChevron.classList.toggle('rotate-180');
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          closeMobileMenu();
+        });
+      });
+    });
+  </script>
+</body>
+</html>
